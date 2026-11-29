@@ -38,7 +38,7 @@ Total: **216,768** lines of code across **1667** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,867 · **Forks**: 358 · **Open issues**: 2,405 · **Contributors**: 368
+- **Stars**: 3,868 · **Forks**: 357 · **Open issues**: 2,405 · **Contributors**: 368
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **216,768** lines of code across **1667** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 5 | 6 | 2 | 4 | 7 |
-| last60d | 2026-09-29 | 0 | 19 | 10 | 6 | 7 | 26 |
-| 90d | 2026-08-30 | 0 | 23 | 12 | 8 | 8 | 30 |
-| last180d | 2026-06-01 | 1 | 81 | 19 | 32 | 37 | 157 |
-| 360d | 2025-12-03 | 5 | 148 | 33 | 65 | 58 | 1087 |
-| last720d | 2024-12-08 | 11 | 233 | 37 | 124 | 91 | 1443 |
+| 30d | 2026-10-30 | 0 | 5 | 6 | 2 | 4 | 7 |
+| last60d | 2026-09-30 | 0 | 19 | 10 | 6 | 7 | 26 |
+| 90d | 2026-08-31 | 0 | 23 | 11 | 8 | 8 | 30 |
+| last180d | 2026-06-02 | 1 | 79 | 19 | 32 | 37 | 143 |
+| 360d | 2025-12-04 | 5 | 147 | 33 | 65 | 58 | 1067 |
+| last720d | 2024-12-09 | 11 | 233 | 37 | 123 | 91 | 1443 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for neomutt lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:55:05Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:10:28Z._
