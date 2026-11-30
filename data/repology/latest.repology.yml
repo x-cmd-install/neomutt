@@ -1,5 +1,5 @@
-- repo: raspbian_testing
-  subrepo: main
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: neomutt
   binnames:
     - neomutt
@@ -13,19 +13,14 @@
     - charlesmelara@riseup.net
   categories:
     - misc
-- repo: alpine_3_17
-  subrepo: community
-  srcname: neomutt
-  binname: neomutt-lang
-  visiblename: neomutt-lang
-  version: "20220429"
-  origversion: 20220429-r2
-  status: outdated
-  summary: Languages for package neomutt
-  maintainers:
-    - caskd@redxen.eu
-  licenses:
-    - GPL-2.0-or-later
+- repo: slackbuilds
+  srcname: network/neomutt
+  visiblename: network/neomutt
+  version: "20260616"
+  origversion: null
+  status: newest
+  categories:
+    - network
 - repo: alpine_3_17
   subrepo: community
   srcname: neomutt
@@ -48,6 +43,19 @@
   origversion: 20220429-r2
   status: outdated
   summary: Mutt with miscellaneous fixes and feature patches (documentation)
+  maintainers:
+    - caskd@redxen.eu
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_17
+  subrepo: community
+  srcname: neomutt
+  binname: neomutt-lang
+  visiblename: neomutt-lang
+  version: "20220429"
+  origversion: 20220429-r2
+  status: outdated
+  summary: Languages for package neomutt
   maintainers:
     - caskd@redxen.eu
   licenses:
@@ -454,15 +462,6 @@
     - cem@carbslinux.org
   licenses:
     - GPL-2.0-or-later
-- repo: kiss_community
-  subrepo: community
-  srcname: neomutt
-  visiblename: neomutt
-  version: "20260504"
-  origversion: null
-  status: outdated
-  maintainers:
-    - ben@bvnf.space
 - repo: crux_37
   subrepo: contrib
   srcname: neomutt
@@ -628,37 +627,6 @@
     - mutt@packages.debian.org
     - antonio@debian.org
     - charlesmelara@riseup.net
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: neomutt
-  binnames:
-    - neomutt
-  visiblename: neomutt
-  version: "20260616"
-  origversion: 20260616+dfsg-1
-  status: newest
-  maintainers:
-    - mutt@packages.debian.org
-    - antonio@debian.org
-    - charlesmelara@riseup.net
-  categories:
-    - misc
-- repo: fedora_39
-  subrepo: release
-  srcname: neomutt
-  binnames:
-    - neomutt
-    - neomutt-debuginfo
-    - neomutt-debugsource
-  visiblename: neomutt
-  version: "20230517"
-  origversion: 6:20230517-2.fc39
-  status: legacy
-  summary: Text mode Mail Client
-  licenses:
-    - GPLv2+ and BSD and MIT and Public Domain
-  categories:
-    - Unspecified
 - repo: fedora_39
   subrepo: updates
   srcname: neomutt
@@ -673,6 +641,22 @@
   summary: Text mode Mail Client
   licenses:
     - GPL-2.0-or-later AND LicenseRef-Callaway-BSD AND LicenseRef-Callaway-MIT AND LicenseRef-Callaway-Public-Domain
+  categories:
+    - Unspecified
+- repo: fedora_39
+  subrepo: release
+  srcname: neomutt
+  binnames:
+    - neomutt
+    - neomutt-debuginfo
+    - neomutt-debugsource
+  visiblename: neomutt
+  version: "20230517"
+  origversion: 6:20230517-2.fc39
+  status: legacy
+  summary: Text mode Mail Client
+  licenses:
+    - GPLv2+ and BSD and MIT and Public Domain
   categories:
     - Unspecified
 - repo: fedora_40
@@ -708,20 +692,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: release
-  srcname: neomutt
-  binnames:
-    - neomutt
-  visiblename: neomutt
-  version: "20241002"
-  origversion: 6:20241002-1.fc41
-  status: legacy
-  summary: Text mode Mail Client
-  licenses:
-    - GPL-2.0-or-later AND LicenseRef-Callaway-BSD AND LicenseRef-Callaway-MIT AND LicenseRef-Callaway-Public-Domain
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: updates
   srcname: neomutt
   binnames:
@@ -730,6 +700,20 @@
   version: "20250905"
   origversion: 6:20250905-1.fc41
   status: outdated
+  summary: Text mode Mail Client
+  licenses:
+    - GPL-2.0-or-later AND LicenseRef-Callaway-BSD AND LicenseRef-Callaway-MIT AND LicenseRef-Callaway-Public-Domain
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: release
+  srcname: neomutt
+  binnames:
+    - neomutt
+  visiblename: neomutt
+  version: "20241002"
+  origversion: 6:20241002-1.fc41
+  status: legacy
   summary: Text mode Mail Client
   licenses:
     - GPL-2.0-or-later AND LicenseRef-Callaway-BSD AND LicenseRef-Callaway-MIT AND LicenseRef-Callaway-Public-Domain
@@ -764,20 +748,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: updates
-  srcname: neomutt
-  binnames:
-    - neomutt
-  visiblename: neomutt
-  version: "20260616"
-  origversion: 6:20260616-1.fc43
-  status: newest
-  summary: Text mode Mail Client
-  licenses:
-    - GPL-2.0-or-later AND LicenseRef-Callaway-BSD AND LicenseRef-Callaway-MIT AND LicenseRef-Callaway-Public-Domain
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: release
   srcname: neomutt
   binnames:
@@ -786,6 +756,20 @@
   version: "20250905"
   origversion: 6:20250905-1.fc43
   status: legacy
+  summary: Text mode Mail Client
+  licenses:
+    - GPL-2.0-or-later AND LicenseRef-Callaway-BSD AND LicenseRef-Callaway-MIT AND LicenseRef-Callaway-Public-Domain
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: updates
+  srcname: neomutt
+  binnames:
+    - neomutt
+  visiblename: neomutt
+  version: "20260616"
+  origversion: 6:20260616-1.fc43
+  status: newest
   summary: Text mode Mail Client
   licenses:
     - GPL-2.0-or-later AND LicenseRef-Callaway-BSD AND LicenseRef-Callaway-MIT AND LicenseRef-Callaway-Public-Domain
@@ -872,6 +856,21 @@
     - GPL-2
   categories:
     - mail-client
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: neomutt
+  binnames:
+    - neomutt
+  visiblename: neomutt
+  version: "20250510"
+  origversion: 20250510+dfsg-2
+  status: outdated
+  maintainers:
+    - mutt@packages.debian.org
+    - antonio@debian.org
+    - charlesmelara@riseup.net
+  categories:
+    - mail
 - repo: gentoo
   srcname: mail-client/neomutt
   visiblename: mail-client/neomutt
@@ -922,6 +921,15 @@
     - charlesmelara@riseup.net
   categories:
     - misc
+- repo: kiss_community
+  subrepo: community
+  srcname: neomutt
+  visiblename: neomutt
+  version: "20260504"
+  origversion: null
+  status: outdated
+  maintainers:
+    - ben@bvnf.space
 - repo: liguros_stable
   srcname: mail-client/neomutt
   visiblename: mail-client/neomutt
@@ -1095,20 +1103,6 @@
     - charlesmelara@riseup.net
   categories:
     - mail
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: neomutt
-  binnames:
-    - neomutt
-  visiblename: neomutt
-  version: "20220429"
-  origversion: 20220429+dfsg1-4.1
-  status: outdated
-  maintainers:
-    - mutt@packages.debian.org
-    - antonio@debian.org
-  categories:
-    - misc
 - repo: nix_stable_24_05
   srcname: neomutt
   visiblename: neomutt
@@ -1259,21 +1253,6 @@
     - stu.ports@spacehopper.org
   categories:
     - mail
-- repo: raspbian_stable
-  subrepo: main
-  srcname: neomutt
-  binnames:
-    - neomutt
-  visiblename: neomutt
-  version: "20250510"
-  origversion: 20250510+dfsg-2
-  status: outdated
-  maintainers:
-    - mutt@packages.debian.org
-    - antonio@debian.org
-    - charlesmelara@riseup.net
-  categories:
-    - misc
 - repo: openbsd
   srcname: mail/neomutt
   binname: neomutt
@@ -1375,7 +1354,7 @@
   licenses:
     - GPL-2.0-only
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: neomutt
   binnames:
     - neomutt
@@ -1390,7 +1369,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: neomutt
   binnames:
     - neomutt
@@ -1455,8 +1434,22 @@
   version: "20260616"
   origversion: 20260616-3
   status: newest
-- repo: pureos_landing
-  subrepo: landing/main
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: neomutt
+  binnames:
+    - neomutt
+  visiblename: neomutt
+  version: "20220429"
+  origversion: 20220429+dfsg1-4.1
+  status: outdated
+  maintainers:
+    - mutt@packages.debian.org
+    - antonio@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
   srcname: neomutt
   binnames:
     - neomutt
@@ -1469,15 +1462,22 @@
     - antonio@debian.org
     - charlesmelara@riseup.net
   categories:
-    - mail
-- repo: slackbuilds
-  srcname: network/neomutt
-  visiblename: network/neomutt
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: neomutt
+  binnames:
+    - neomutt
+  visiblename: neomutt
   version: "20260616"
-  origversion: null
+  origversion: 20260616+dfsg-1
   status: newest
+  maintainers:
+    - mutt@packages.debian.org
+    - antonio@debian.org
+    - charlesmelara@riseup.net
   categories:
-    - network
+    - misc
 - repo: stalix
   srcname: bin/neo/mutt
   binname: bin/neo/mutt
@@ -1646,17 +1646,20 @@
   summary: A version of mutt with added features
   maintainers:
     - wonkru-dev@proton.me
-- repo: chimera
-  subrepo: user
+- repo: devuan_4_0
+  subrepo: chimaera/main
   srcname: neomutt
-  binname: neomutt
+  binnames:
+    - neomutt
   visiblename: neomutt
-  version: 2026.06.16
-  origversion: 2026.06.16-r1
+  version: "20201127"
+  origversion: 20201127+dfsg.1-1.2
   status: outdated
-  summary: Mail reader
-  licenses:
-    - GPL-2.0-or-later
+  maintainers:
+    - mutt@packages.debian.org
+    - antonio@debian.org
+  categories:
+    - misc
   vulnerable: true
 - repo: chimera
   subrepo: user
@@ -1667,18 +1670,6 @@
   origversion: 2026.06.16-r1
   status: outdated
   summary: Mail reader (documentation)
-  licenses:
-    - GPL-2.0-or-later
-  vulnerable: true
-- repo: chimera
-  subrepo: user
-  srcname: neomutt
-  binname: neomutt-locale
-  visiblename: neomutt-locale
-  version: 2026.06.16
-  origversion: 2026.06.16-r1
-  status: outdated
-  summary: Mail reader (locale data)
   licenses:
     - GPL-2.0-or-later
   vulnerable: true
@@ -1709,20 +1700,29 @@
   categories:
     - misc
   vulnerable: true
-- repo: devuan_4_0
-  subrepo: chimaera/main
+- repo: chimera
+  subrepo: user
   srcname: neomutt
-  binnames:
-    - neomutt
-  visiblename: neomutt
-  version: "20201127"
-  origversion: 20201127+dfsg.1-1.2
+  binname: neomutt-locale
+  visiblename: neomutt-locale
+  version: 2026.06.16
+  origversion: 2026.06.16-r1
   status: outdated
-  maintainers:
-    - mutt@packages.debian.org
-    - antonio@debian.org
-  categories:
-    - misc
+  summary: Mail reader (locale data)
+  licenses:
+    - GPL-2.0-or-later
+  vulnerable: true
+- repo: chimera
+  subrepo: user
+  srcname: neomutt
+  binname: neomutt
+  visiblename: neomutt
+  version: 2026.06.16
+  origversion: 2026.06.16-r1
+  status: outdated
+  summary: Mail reader
+  licenses:
+    - GPL-2.0-or-later
   vulnerable: true
 - repo: pardus_21
   subrepo: main
