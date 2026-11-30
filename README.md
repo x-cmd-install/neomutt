@@ -14,12 +14,12 @@ x install neomutt
 
 ## Code insight
 
-Total: **216,768** lines of code across **1667** files in the top 5 languages.
+Total: **217,014** lines of code across **1667** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 198,026 | 71,845 | 36,223 | 1190 |
-| CHeader | 13,678 | 15,371 | 3,682 | 462 |
+| C | 198,271 | 71,802 | 36,217 | 1190 |
+| CHeader | 13,679 | 15,371 | 3,682 | 462 |
 | Sh | 2,033 | 450 | 202 | 5 |
 | ModuleDef | 1,066 | 0 | 120 | 1 |
 | Tcl | 1,065 | 650 | 155 | 9 |
@@ -33,7 +33,7 @@ Total: **216,768** lines of code across **1667** files in the top 5 languages.
 ## Release
 
 - **Latest**: `20260616` (2026-06-16)
-- **Last commit**: 2026-11-24
+- **Last commit**: 2026-11-29
 - **Assets in release**: 3
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **216,768** lines of code across **1667** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 100 · **Merged PRs**: 1944 · **Open PRs**: 41 · **Closed issues**: 2138 · **Open issues**: 267 · **Commits**: 18795
+- **Releases**: 100 · **Merged PRs**: 1944 · **Open PRs**: 41 · **Closed issues**: 2138 · **Open issues**: 267 · **Commits**: 18799
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 5 | 6 | 2 | 4 | 7 |
-| last60d | 2026-09-30 | 0 | 19 | 10 | 6 | 7 | 26 |
-| 90d | 2026-08-31 | 0 | 23 | 11 | 8 | 8 | 30 |
-| last180d | 2026-06-02 | 1 | 79 | 19 | 32 | 37 | 143 |
-| 360d | 2025-12-04 | 5 | 147 | 33 | 65 | 58 | 1067 |
-| last720d | 2024-12-09 | 11 | 233 | 37 | 123 | 91 | 1443 |
+| 30d | 2026-10-31 | 0 | 5 | 6 | 2 | 4 | 11 |
+| last60d | 2026-10-01 | 0 | 19 | 10 | 6 | 7 | 30 |
+| 90d | 2026-09-01 | 0 | 23 | 11 | 8 | 8 | 34 |
+| last180d | 2026-06-03 | 1 | 79 | 19 | 32 | 36 | 147 |
+| 360d | 2025-12-05 | 5 | 146 | 33 | 65 | 58 | 1071 |
+| last720d | 2024-12-10 | 11 | 232 | 37 | 123 | 91 | 1447 |
 
 ## Release assets
 
@@ -62,6 +62,25 @@ Total: **216,768** lines of code across **1667** files in the top 5 languages.
 | [20260616-CHECKSUM](https://github.com/neomutt/neomutt/releases/download/20260616/20260616-CHECKSUM) | 1.1 KiB | `other` |
 | [20260616.tar.gz.sig](https://github.com/neomutt/neomutt/releases/download/20260616/20260616.tar.gz.sig) | 566 B | `other` |
 | [20260616.zip.sig](https://github.com/neomutt/neomutt/releases/download/20260616/20260616.zip.sig) | 566 B | `other` |
+
+## Distribution status
+
+Reported by **137** distros on [repology.org](https://repology.org/project/neomutt). **49** are ✅ on the latest upstream release, **76** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `20260616` | ✅ latest |
+| Debian 14 | `20260616` | ✅ latest |
+| Debian 13 | `20250510` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `20260105` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `20231103` | ⚠️ outdated |
+| Arch | `20260616` | ✅ latest |
+| Homebrew | `20260616` | ✅ latest |
+| Fedora rawhide | `20260616` | ✅ latest |
+| Nix unstable | `20260616` | ✅ latest |
+| Void | `20260616` | ✅ latest |
+| Alpine edge | `20260616` | ✅ latest |
+| openSUSE Tumbleweed | `20260616` | ✅ latest |
 
 ## Improve this data
 
@@ -72,4 +91,4 @@ Install metadata for neomutt lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:10:28Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:02:04Z._
