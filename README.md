@@ -24,6 +24,16 @@ Total: **217,014** lines of code across **1667** files in the top 5 languages.
 | ModuleDef | 1,066 | 0 | 120 | 1 |
 | Tcl | 1,065 | 650 | 155 | 9 |
 
+## OpenSSF Scorecard
+
+Overall score: **7.8 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (2/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## Source
 
 - **Upstream**: <https://github.com/neomutt/neomutt>
@@ -33,27 +43,27 @@ Total: **217,014** lines of code across **1667** files in the top 5 languages.
 ## Release
 
 - **Latest**: `20260616` (2026-06-16)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-11-30
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 3,868 · **Forks**: 357 · **Open issues**: 2,405 · **Contributors**: 368
+- **Stars**: 3,869 · **Forks**: 357 · **Open issues**: 2,405 · **Contributors**: 368
 
 ## Totals (cumulative)
 
-- **Releases**: 100 · **Merged PRs**: 1944 · **Open PRs**: 41 · **Closed issues**: 2138 · **Open issues**: 267 · **Commits**: 18799
+- **Releases**: 100 · **Merged PRs**: 1945 · **Open PRs**: 40 · **Closed issues**: 2138 · **Open issues**: 267 · **Commits**: 18800
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 5 | 6 | 2 | 4 | 11 |
-| last60d | 2026-10-01 | 0 | 19 | 10 | 6 | 7 | 30 |
-| 90d | 2026-09-01 | 0 | 23 | 11 | 8 | 8 | 34 |
-| last180d | 2026-06-03 | 1 | 79 | 19 | 32 | 36 | 147 |
-| 360d | 2025-12-05 | 5 | 146 | 33 | 65 | 58 | 1071 |
-| last720d | 2024-12-10 | 11 | 232 | 37 | 123 | 91 | 1447 |
+| 30d | 2026-11-01 | 0 | 6 | 5 | 2 | 4 | 12 |
+| last60d | 2026-10-02 | 0 | 20 | 9 | 5 | 7 | 31 |
+| 90d | 2026-09-02 | 0 | 24 | 10 | 8 | 8 | 35 |
+| last180d | 2026-06-04 | 1 | 79 | 18 | 31 | 36 | 148 |
+| 360d | 2025-12-06 | 5 | 145 | 32 | 64 | 58 | 1072 |
+| last720d | 2024-12-11 | 11 | 233 | 36 | 122 | 91 | 1437 |
 
 ## Release assets
 
@@ -65,7 +75,7 @@ Total: **217,014** lines of code across **1667** files in the top 5 languages.
 
 ## Distribution status
 
-Reported by **137** distros on [repology.org](https://repology.org/project/neomutt). **49** are ✅ on the latest upstream release, **76** are ⚠️ on an older version.
+Reported by **132** distros on [repology.org](https://repology.org/project/neomutt). **49** are ✅ on the latest upstream release, **72** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -91,4 +101,4 @@ Install metadata for neomutt lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:02:04Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:55:15Z._
