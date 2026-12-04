@@ -48,7 +48,7 @@ x install neomutt
 
 ## 流行度
 
-- **Star**: 3,869 · **Fork**: 358 · **开放 issue**: 2,405 · **贡献者**: 368
+- **Star**: 3,870 · **Fork**: 359 · **开放 issue**: 2,405 · **贡献者**: 368
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install neomutt
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 6 | 5 | 2 | 4 | 12 |
-| last60d | 2026-10-03 | 0 | 20 | 9 | 5 | 7 | 31 |
-| 90d | 2026-09-03 | 0 | 24 | 9 | 8 | 7 | 35 |
-| last180d | 2026-06-05 | 1 | 79 | 18 | 31 | 36 | 148 |
-| 360d | 2025-12-07 | 5 | 145 | 32 | 64 | 58 | 1072 |
-| last720d | 2024-12-12 | 11 | 233 | 36 | 122 | 91 | 1437 |
+| 30d | 2026-11-04 | 0 | 6 | 5 | 2 | 4 | 12 |
+| last60d | 2026-10-05 | 0 | 18 | 9 | 5 | 7 | 31 |
+| 90d | 2026-09-05 | 0 | 24 | 9 | 8 | 7 | 35 |
+| last180d | 2026-06-07 | 1 | 77 | 18 | 30 | 36 | 148 |
+| 360d | 2025-12-09 | 5 | 142 | 32 | 64 | 58 | 1072 |
+| last720d | 2024-12-14 | 10 | 233 | 36 | 122 | 91 | 1419 |
 
 ## Release 资产
 
@@ -72,25 +72,6 @@ x install neomutt
 | [20260616-CHECKSUM](https://github.com/neomutt/neomutt/releases/download/20260616/20260616-CHECKSUM) | 1.1 KiB | `other` |
 | [20260616.tar.gz.sig](https://github.com/neomutt/neomutt/releases/download/20260616/20260616.tar.gz.sig) | 566 B | `other` |
 | [20260616.zip.sig](https://github.com/neomutt/neomutt/releases/download/20260616/20260616.zip.sig) | 566 B | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/neomutt) 上共有 **131** 个发行版报告此项目。**48** 个 ✅ 已是最新上游版本，**72** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `20260616` | ✅ latest |
-| Debian 14 | `20260616` | ✅ latest |
-| Debian 13 | `20250510` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `20260105` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `20231103` | ⚠️ outdated |
-| Arch | `20260616` | ✅ latest |
-| Homebrew | `20260616` | ✅ latest |
-| Fedora rawhide | `20260616` | ✅ latest |
-| Nix unstable | `20260616` | ✅ latest |
-| Void | `20260616` | ✅ latest |
-| Alpine edge | `20260616` | ✅ latest |
-| openSUSE Tumbleweed | `20260616` | ✅ latest |
 
 ## 改进这些数据
 
@@ -101,4 +82,4 @@ neomutt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261202.yml` · 2026-12-02T21:54:53Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T01:03:14Z._
