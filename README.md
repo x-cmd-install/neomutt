@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 6 | 5 | 1 | 3 | 12 |
-| last60d | 2026-10-06 | 0 | 18 | 9 | 5 | 7 | 31 |
-| 90d | 2026-09-06 | 0 | 24 | 9 | 8 | 7 | 35 |
-| last180d | 2026-06-08 | 1 | 77 | 17 | 30 | 36 | 148 |
-| 360d | 2025-12-10 | 5 | 142 | 32 | 64 | 58 | 1072 |
-| last720d | 2024-12-15 | 10 | 232 | 36 | 121 | 91 | 1419 |
+| 30d | 2026-11-06 | 0 | 6 | 4 | 1 | 3 | 12 |
+| last60d | 2026-10-07 | 0 | 17 | 9 | 5 | 7 | 28 |
+| 90d | 2026-09-07 | 0 | 23 | 9 | 8 | 7 | 34 |
+| last180d | 2026-06-09 | 1 | 77 | 16 | 30 | 36 | 120 |
+| 360d | 2025-12-11 | 5 | 142 | 32 | 64 | 58 | 1055 |
+| last720d | 2024-12-16 | 10 | 230 | 36 | 121 | 91 | 1419 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for neomutt lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:33:09Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:21:32Z._
