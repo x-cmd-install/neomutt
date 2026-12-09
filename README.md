@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,877 · **Forks**: 361 · **Open issues**: 2,405 · **Contributors**: 368
+- **Stars**: 3,877 · **Forks**: 362 · **Open issues**: 2,405 · **Contributors**: 368
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 6 | 6 | 1 | 2 | 12 |
-| last60d | 2026-10-09 | 0 | 16 | 12 | 5 | 6 | 28 |
-| 90d | 2026-09-09 | 0 | 23 | 12 | 7 | 7 | 34 |
-| last180d | 2026-06-11 | 1 | 76 | 19 | 30 | 36 | 120 |
-| 360d | 2025-12-13 | 4 | 142 | 35 | 62 | 58 | 1055 |
-| last720d | 2024-12-18 | 10 | 227 | 39 | 119 | 91 | 1415 |
+| 30d | 2026-11-09 | 0 | 6 | 6 | 1 | 2 | 12 |
+| last60d | 2026-10-10 | 0 | 16 | 12 | 4 | 6 | 28 |
+| 90d | 2026-09-10 | 0 | 23 | 12 | 7 | 7 | 34 |
+| last180d | 2026-06-12 | 1 | 76 | 19 | 30 | 36 | 120 |
+| 360d | 2025-12-14 | 4 | 142 | 35 | 61 | 58 | 1055 |
+| last720d | 2024-12-19 | 10 | 227 | 39 | 119 | 91 | 1414 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for neomutt lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:36:07Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:06:24Z._
