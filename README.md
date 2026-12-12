@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,879 · **Forks**: 363 · **Open issues**: 2,405 · **Contributors**: 368
+- **Stars**: 3,879 · **Forks**: 364 · **Open issues**: 2,405 · **Contributors**: 368
 
 ## Totals (cumulative)
 
-- **Releases**: 100 · **Merged PRs**: 1945 · **Open PRs**: 43 · **Closed issues**: 2138 · **Open issues**: 267 · **Commits**: 18800
+- **Releases**: 100 · **Merged PRs**: 1945 · **Open PRs**: 47 · **Closed issues**: 2138 · **Open issues**: 267 · **Commits**: 18800
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 6 | 6 | 0 | 2 | 12 |
-| last60d | 2026-10-12 | 0 | 16 | 12 | 4 | 6 | 28 |
-| 90d | 2026-09-12 | 0 | 23 | 12 | 7 | 7 | 34 |
-| last180d | 2026-06-14 | 1 | 75 | 19 | 30 | 36 | 120 |
-| 360d | 2025-12-16 | 4 | 139 | 35 | 58 | 58 | 1055 |
-| last720d | 2024-12-21 | 10 | 227 | 39 | 119 | 91 | 1414 |
+| 30d | 2026-11-12 | 0 | 6 | 10 | 0 | 2 | 12 |
+| last60d | 2026-10-13 | 0 | 16 | 16 | 4 | 6 | 28 |
+| 90d | 2026-09-13 | 0 | 23 | 16 | 7 | 7 | 34 |
+| last180d | 2026-06-15 | 1 | 75 | 23 | 30 | 36 | 120 |
+| 360d | 2025-12-17 | 4 | 138 | 39 | 58 | 58 | 1055 |
+| last720d | 2024-12-22 | 10 | 227 | 43 | 118 | 91 | 1414 |
 
 ## Release assets
 
@@ -72,25 +72,6 @@ Lowest-scoring checks:
 | [20260616-CHECKSUM](https://github.com/neomutt/neomutt/releases/download/20260616/20260616-CHECKSUM) | 1.1 KiB | `other` |
 | [20260616.tar.gz.sig](https://github.com/neomutt/neomutt/releases/download/20260616/20260616.tar.gz.sig) | 566 B | `other` |
 | [20260616.zip.sig](https://github.com/neomutt/neomutt/releases/download/20260616/20260616.zip.sig) | 566 B | `other` |
-
-## Distribution status
-
-Reported by **135** distros on [repology.org](https://repology.org/project/neomutt). **52** are ✅ on the latest upstream release, **72** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `20260616` | ✅ latest |
-| Debian 14 | `20260616` | ✅ latest |
-| Debian 13 | `20250510` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `20260105` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `20231103` | ⚠️ outdated |
-| Arch | `20260616` | ✅ latest |
-| Homebrew | `20260616` | ✅ latest |
-| Fedora rawhide | `20260616` | ✅ latest |
-| Nix unstable | `20260616` | ✅ latest |
-| Void | `20260616` | ✅ latest |
-| Alpine edge | `20260616` | ✅ latest |
-| openSUSE Tumbleweed | `20260616` | ✅ latest |
 
 ## Improve this data
 
@@ -101,4 +82,4 @@ Install metadata for neomutt lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:00:23Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:41:58Z._
