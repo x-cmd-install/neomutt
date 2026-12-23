@@ -14,12 +14,12 @@ x install neomutt
 
 ## Code insight
 
-Total: **217,442** lines of code across **1667** files in the top 5 languages.
+Total: **217,429** lines of code across **1667** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 198,597 | 71,905 | 36,274 | 1190 |
-| CHeader | 13,728 | 15,400 | 3,702 | 462 |
+| C | 198,583 | 71,905 | 36,272 | 1190 |
+| CHeader | 13,729 | 15,400 | 3,702 | 462 |
 | Sh | 2,033 | 450 | 202 | 5 |
 | ModuleDef | 1,068 | 0 | 120 | 1 |
 | Tcl | 1,065 | 650 | 155 | 9 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `20260616` (2026-06-16)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 3,879 · **Forks**: 368 · **Open issues**: 2,408 · **Contributors**: 376
+- **Stars**: 3,881 · **Forks**: 367 · **Open issues**: 2,409 · **Contributors**: 376
 
 ## Totals (cumulative)
 
-- **Releases**: 100 · **Merged PRs**: 1958 · **Open PRs**: 45 · **Closed issues**: 2144 · **Open issues**: 264 · **Commits**: 18843
+- **Releases**: 100 · **Merged PRs**: 1958 · **Open PRs**: 46 · **Closed issues**: 2144 · **Open issues**: 265 · **Commits**: 18847
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 9 | 12 | 0 | 4 | 39 |
-| last60d | 2026-10-23 | 0 | 16 | 16 | 3 | 7 | 49 |
-| 90d | 2026-09-23 | 0 | 31 | 17 | 7 | 9 | 73 |
-| last180d | 2026-06-25 | 0 | 85 | 22 | 33 | 35 | 150 |
-| 360d | 2025-12-27 | 4 | 149 | 37 | 60 | 57 | 1048 |
-| last720d | 2025-01-01 | 10 | 239 | 41 | 119 | 90 | 1456 |
+| 30d | 2026-11-23 | 0 | 9 | 13 | 0 | 5 | 43 |
+| last60d | 2026-10-24 | 0 | 16 | 17 | 3 | 8 | 53 |
+| 90d | 2026-09-24 | 0 | 31 | 18 | 7 | 10 | 77 |
+| last180d | 2026-06-26 | 0 | 84 | 23 | 32 | 36 | 154 |
+| 360d | 2025-12-28 | 4 | 149 | 38 | 60 | 58 | 1052 |
+| last720d | 2025-01-02 | 10 | 239 | 42 | 119 | 91 | 1460 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for neomutt lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:34:35Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:59:17Z._
