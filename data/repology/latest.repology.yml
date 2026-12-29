@@ -1,3 +1,56 @@
+- repo: cygwin
+  srcname: neomutt
+  binname: neomutt-debuginfo
+  visiblename: neomutt-debuginfo
+  version: "20241002"
+  origversion: 20241002-1
+  status: outdated
+  summary: NeoMutt is a command line mail reader (or MUA)
+  maintainers:
+    - federico.kircheis@cygwin
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Debug
+- repo: parrot
+  subrepo: parrot/main
+  srcname: neomutt
+  binnames:
+    - neomutt
+  visiblename: neomutt
+  version: "20250510"
+  origversion: 20250510+dfsg-2
+  status: outdated
+  maintainers:
+    - mutt@packages.debian.org
+    - antonio@debian.org
+    - charlesmelara@riseup.net
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: neomutt
+  binnames:
+    - neomutt
+  visiblename: neomutt
+  version: "20250510"
+  origversion: 20250510+dfsg-2
+  status: outdated
+  maintainers:
+    - mutt@packages.debian.org
+    - antonio@debian.org
+    - charlesmelara@riseup.net
+  categories:
+    - misc
+- repo: pclinuxos
+  srcname: neomutt
+  visiblename: neomutt
+  version: "20250510"
+  origversion: 20250510-1pclos2025
+  status: outdated
+  summary: A command line mail reader based on Mutt
+  categories:
+    - Networking/Mail
 - repo: alpine_3_18
   subrepo: community
   srcname: neomutt
@@ -336,6 +389,20 @@
     - me@runxiyu.org
   licenses:
     - GPL-2.0-or-later
+- repo: cygwin
+  srcname: neomutt
+  binname: neomutt
+  visiblename: neomutt
+  version: "20241002"
+  origversion: 20241002-1
+  status: outdated
+  summary: NeoMutt is a command line mail reader (or MUA)
+  maintainers:
+    - federico.kircheis@cygwin
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Mail
 - repo: alpine_edge
   subrepo: community
   srcname: neomutt
@@ -459,34 +526,6 @@
   summary: a fork of Mutt with added features
   maintainers:
     - tbier@posteo.de
-- repo: cygwin
-  srcname: neomutt
-  binname: neomutt
-  visiblename: neomutt
-  version: "20241002"
-  origversion: 20241002-1
-  status: outdated
-  summary: NeoMutt is a command line mail reader (or MUA)
-  maintainers:
-    - federico.kircheis@cygwin
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Mail
-- repo: cygwin
-  srcname: neomutt
-  binname: neomutt-debuginfo
-  visiblename: neomutt-debuginfo
-  version: "20241002"
-  origversion: 20241002-1
-  status: outdated
-  summary: NeoMutt is a command line mail reader (or MUA)
-  maintainers:
-    - federico.kircheis@cygwin
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Debug
 - repo: debian_12
   subrepo: bookworm/main
   srcname: neomutt
@@ -605,22 +644,6 @@
   categories:
     - misc
 - repo: fedora_40
-  subrepo: release
-  srcname: neomutt
-  binnames:
-    - neomutt
-    - neomutt-debuginfo
-    - neomutt-debugsource
-  visiblename: neomutt
-  version: "20240201"
-  origversion: 6:20240201-1.fc40
-  status: legacy
-  summary: Text mode Mail Client
-  licenses:
-    - GPLv2+ and BSD and MIT and Public Domain
-  categories:
-    - Unspecified
-- repo: fedora_40
   subrepo: updates
   srcname: neomutt
   binnames:
@@ -634,6 +657,22 @@
   summary: Text mode Mail Client
   licenses:
     - GPL-2.0-or-later AND LicenseRef-Callaway-BSD AND LicenseRef-Callaway-MIT AND LicenseRef-Callaway-Public-Domain
+  categories:
+    - Unspecified
+- repo: fedora_40
+  subrepo: release
+  srcname: neomutt
+  binnames:
+    - neomutt
+    - neomutt-debuginfo
+    - neomutt-debugsource
+  visiblename: neomutt
+  version: "20240201"
+  origversion: 6:20240201-1.fc40
+  status: legacy
+  summary: Text mode Mail Client
+  licenses:
+    - GPLv2+ and BSD and MIT and Public Domain
   categories:
     - Unspecified
 - repo: fedora_41
@@ -721,20 +760,6 @@
   categories:
     - Unspecified
 - repo: fedora_44
-  subrepo: release
-  srcname: neomutt
-  binnames:
-    - neomutt
-  visiblename: neomutt
-  version: "20260105"
-  origversion: 6:20260105-2.fc44
-  status: legacy
-  summary: Text mode Mail Client
-  licenses:
-    - GPL-2.0-or-later AND LicenseRef-Callaway-BSD AND LicenseRef-Callaway-MIT AND LicenseRef-Callaway-Public-Domain
-  categories:
-    - Unspecified
-- repo: fedora_44
   subrepo: updates
   srcname: neomutt
   binnames:
@@ -743,6 +768,20 @@
   version: "20260616"
   origversion: 6:20260616-1.fc44
   status: newest
+  summary: Text mode Mail Client
+  licenses:
+    - GPL-2.0-or-later AND LicenseRef-Callaway-BSD AND LicenseRef-Callaway-MIT AND LicenseRef-Callaway-Public-Domain
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: release
+  srcname: neomutt
+  binnames:
+    - neomutt
+  visiblename: neomutt
+  version: "20260105"
+  origversion: 6:20260105-2.fc44
+  status: legacy
   summary: Text mode Mail Client
   licenses:
     - GPL-2.0-or-later AND LicenseRef-Callaway-BSD AND LicenseRef-Callaway-MIT AND LicenseRef-Callaway-Public-Domain
@@ -1070,21 +1109,6 @@
     - ethan@ethancedwards.com
   licenses:
     - GPL-2.0-or-later
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: neomutt
-  binnames:
-    - neomutt
-  visiblename: neomutt
-  version: "20250510"
-  origversion: 20250510+dfsg-2
-  status: outdated
-  maintainers:
-    - mutt@packages.debian.org
-    - antonio@debian.org
-    - charlesmelara@riseup.net
-  categories:
-    - mail
 - repo: nix_stable_26_05
   srcname: neomutt
   visiblename: neomutt
@@ -1098,18 +1122,6 @@
     - ethan@ethancedwards.com
   licenses:
     - GPL-2.0-or-later
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: neomutt
-  visiblename: neomutt
-  version: "20230517"
-  origversion: 20230517-bp156.1.9
-  status: outdated
-  summary: A command line mail reader (or MUA), a fork of Mutt with added features
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Productivity/Networking/Email/Clients
 - repo: nix_stable_26_11
   srcname: neomutt
   visiblename: neomutt
@@ -1266,6 +1278,18 @@
     - GPL-2.0-or-later
   categories:
     - Productivity/Networking/Email/Clients
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: neomutt
+  visiblename: neomutt
+  version: "20230517"
+  origversion: 20230517-bp156.1.9
+  status: outdated
+  summary: A command line mail reader (or MUA), a fork of Mutt with added features
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Productivity/Networking/Email/Clients
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: neomutt
@@ -1285,45 +1309,6 @@
     - GPL-2.0-or-later
   categories:
     - Productivity/Networking/Email/Clients
-- repo: parrot
-  subrepo: parrot/main
-  srcname: neomutt
-  binnames:
-    - neomutt
-  visiblename: neomutt
-  version: "20250510"
-  origversion: 20250510+dfsg-2
-  status: outdated
-  maintainers:
-    - mutt@packages.debian.org
-    - antonio@debian.org
-    - charlesmelara@riseup.net
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: neomutt
-  binnames:
-    - neomutt
-  visiblename: neomutt
-  version: "20250510"
-  origversion: 20250510+dfsg-2
-  status: outdated
-  maintainers:
-    - mutt@packages.debian.org
-    - antonio@debian.org
-    - charlesmelara@riseup.net
-  categories:
-    - misc
-- repo: pclinuxos
-  srcname: neomutt
-  visiblename: neomutt
-  version: "20250510"
-  origversion: 20250510-1pclos2025
-  status: outdated
-  summary: A command line mail reader based on Mutt
-  categories:
-    - Networking/Mail
 - repo: pkgsrc_2026_2
   srcname: mail/neomutt
   binname: neomutt
@@ -1366,6 +1351,21 @@
   version: "20260616"
   origversion: 20260616-3
   status: newest
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: neomutt
+  binnames:
+    - neomutt
+  visiblename: neomutt
+  version: "20250510"
+  origversion: 20250510+dfsg-2
+  status: outdated
+  maintainers:
+    - mutt@packages.debian.org
+    - antonio@debian.org
+    - charlesmelara@riseup.net
+  categories:
+    - mail
 - repo: raspbian_oldstable
   subrepo: main
   srcname: neomutt
@@ -1598,21 +1598,6 @@
   summary: A version of mutt with added features
   maintainers:
     - wonkru-dev@proton.me
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: neomutt
-  binnames:
-    - neomutt
-  visiblename: neomutt
-  version: "20201127"
-  origversion: 20201127+dfsg.1-1.2
-  status: outdated
-  maintainers:
-    - mutt@packages.debian.org
-    - antonio@debian.org
-  categories:
-    - mail
-  vulnerable: true
 - repo: chimera
   subrepo: user
   srcname: neomutt
@@ -1705,6 +1690,21 @@
     - antonio@debian.org
   categories:
     - misc
+  vulnerable: true
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: neomutt
+  binnames:
+    - neomutt
+  visiblename: neomutt
+  version: "20201127"
+  origversion: 20201127+dfsg.1-1.2
+  status: outdated
+  maintainers:
+    - mutt@packages.debian.org
+    - antonio@debian.org
+  categories:
+    - mail
   vulnerable: true
 - repo: ubuntu_18_04
   subrepo: bionic/universe
